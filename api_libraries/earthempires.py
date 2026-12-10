@@ -68,9 +68,9 @@ def player_land(df):
 
 def coop_info():
     server_id = "22"
-    round = "15"
-    start = "2026-10-06 00:00"
-    end = "2026-12-04 23:59"
+    round = "16"
+    start = "2026-12-06 00:00"
+    end = "2027-02-03 23:59"
     return server_id, round, start, end
 
 
